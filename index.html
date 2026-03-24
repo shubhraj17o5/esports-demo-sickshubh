@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Void Esports</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self';">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor-glow"></div>
+    
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="logo.png" alt="Void eSports Logo" class="nav-logo">
+            <span class="logo-text">Void<span class="accent">Esports</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="#home" class="hover-link" data-text="Home">Home</a>
+            <a href="#games" class="hover-link" data-text="Games">Games</a>
+            <a href="#gear" class="hover-link" data-text="Gear">Gear</a>
+            <a href="#matches" class="hover-link" data-text="Matches">Matches</a>
+            <a href="#achievements" class="hover-link" data-text="Achievements">Achievements</a>
+            <a href="#socials" class="hover-link mobile-only" data-text="Socials">Socials</a>
+        </div>
+        <a href="#socials" class="btn btn-outline magnetic desktop-only">Socials</a>
+        <button class="menu-toggle" id="menu-btn" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </nav>
+
+    <main>
+        <!-- HOME / HERO -->
+        <section id="home" class="hero glass-panel page-section is-active">
+            <div class="hero-content scroll-reveal">
+                <div class="status-badge magnetic" id="live-time-badge">
+                    <span class="pulse"></span> <span id="live-time" style="color: var(--accent);">00:00:00 AM</span> &nbsp;//&nbsp; <span id="live-date">MON JAN 01</span>
+                </div>
+                <h1 class="headline">DOMINATING <br> <span class="accent glowing-text">THE LOBBY</span></h1>
+                <p class="subtitle">Professional competitive gaming roster executing elite strategies mechanically and tactically.</p>
+                <div class="hero-actions">
+                    <a href="#matches" class="btn btn-primary magnetic">Watch Matches</a>
+                </div>
+            </div>
+            <div class="hero-bg-grid"></div>
+        </section>
+
+        <!-- GAMES & ROSTERS -->
+        <section id="games" class="section page-section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">GAMES & ROSTERS</span></h2>
+                <div class="games-grid">
+                    <div class="game-card scroll-reveal">
+                        <div class="game-thumb" style="background-image: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80');"></div>
+                        <div class="game-info">
+                            <h3>GAME 1</h3>
+                            <p class="game-desc">5v5 tactical precision gameplay</p>
+                            <button class="btn btn-primary roster-toggle" data-roster="roster-val">View Roster</button>
+                        </div>
+                        <div class="roster-panel" id="roster-val">
+                            <div class="roster-row"><span class="role-tag">IGL</span><span>Viper</span><span class="stat">K/D 1.42</span></div>
+                            <div class="roster-row"><span class="role-tag">Entry</span><span>Ghost</span><span class="stat">K/D 1.15</span></div>
+                            <div class="roster-row"><span class="role-tag">Support</span><span>Phantom</span><span class="stat">K/D 1.08</span></div>
+                            <div class="roster-row"><span class="role-tag">Flex</span><span>Specter</span><span class="stat">K/D 1.22</span></div>
+                            <div class="roster-row"><span class="role-tag">Sentinel</span><span>Wraith</span><span class="stat">K/D 0.98</span></div>
+                        </div>
+                    </div>
+                    <div class="game-card scroll-reveal" style="transition-delay: 100ms;">
+                        <div class="game-thumb" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80');"></div>
+                        <div class="game-info">
+                            <h3>GAME 2</h3>
+                            <p class="game-desc">Competitive tactical FPS</p>
+                            <button class="btn btn-primary roster-toggle" data-roster="roster-cs">View Roster</button>
+                        </div>
+                        <div class="roster-panel" id="roster-cs">
+                            <div class="roster-row"><span class="role-tag">AWP</span><span>Blaze</span><span class="stat">K/D 1.35</span></div>
+                            <div class="roster-row"><span class="role-tag">Rifle</span><span>Nova</span><span class="stat">K/D 1.28</span></div>
+                            <div class="roster-row"><span class="role-tag">Entry</span><span>Jett</span><span class="stat">K/D 1.18</span></div>
+                            <div class="roster-row"><span class="role-tag">Lurk</span><span>Shadow</span><span class="stat">K/D 1.05</span></div>
+                            <div class="roster-row"><span class="role-tag">IGL</span><span>Titan</span><span class="stat">K/D 0.92</span></div>
+                        </div>
+                    </div>
+                    <div class="game-card scroll-reveal" style="transition-delay: 200ms;">
+                        <div class="game-thumb" style="background-image: url('https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?auto=format&fit=crop&q=80');"></div>
+                        <div class="game-info">
+                            <h3>GAME 3</h3>
+                            <p class="game-desc">Battle Royale elimination</p>
+                            <button class="btn btn-primary roster-toggle" data-roster="roster-apex">View Roster</button>
+                        </div>
+                        <div class="roster-panel" id="roster-apex">
+                            <div class="roster-row"><span class="role-tag">Fragger</span><span>Fang</span><span class="stat">K/D 2.10</span></div>
+                            <div class="roster-row"><span class="role-tag">Support</span><span>Pulse</span><span class="stat">K/D 1.60</span></div>
+                            <div class="roster-row"><span class="role-tag">IGL</span><span>Orbit</span><span class="stat">K/D 1.45</span></div>
+                        </div>
+                    </div>
+                    <div class="game-card scroll-reveal" style="transition-delay: 300ms;">
+                        <div class="game-thumb" style="background-image: url('https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&q=80');"></div>
+                        <div class="game-info">
+                            <h3>GAME 4</h3>
+                            <p class="game-desc">Strategic MOBA dominance</p>
+                            <button class="btn btn-primary roster-toggle" data-roster="roster-lol">View Roster</button>
+                        </div>
+                        <div class="roster-panel" id="roster-lol">
+                            <div class="roster-row"><span class="role-tag">Top</span><span>Iron</span><span class="stat">WR 68%</span></div>
+                            <div class="roster-row"><span class="role-tag">Jungle</span><span>Feral</span><span class="stat">WR 72%</span></div>
+                            <div class="roster-row"><span class="role-tag">Mid</span><span>Arc</span><span class="stat">WR 65%</span></div>
+                            <div class="roster-row"><span class="role-tag">ADC</span><span>Bolt</span><span class="stat">WR 70%</span></div>
+                            <div class="roster-row"><span class="role-tag">Sup</span><span>Shield</span><span class="stat">WR 66%</span></div>
+                        </div>
+                    </div>
+                    <div class="game-card scroll-reveal" style="transition-delay: 400ms;">
+                        <div class="game-thumb" style="background-image: url('https://images.unsplash.com/photo-1552820728-8b83bb6b2b28?auto=format&fit=crop&q=80');"></div>
+                        <div class="game-info">
+                            <h3>GAME 5</h3>
+                            <p class="game-desc">High-speed racing simulation</p>
+                            <button class="btn btn-primary roster-toggle" data-roster="roster-g5">View Roster</button>
+                        </div>
+                        <div class="roster-panel" id="roster-g5">
+                            <div class="roster-row"><span class="role-tag">Driver</span><span>Nitro</span><span class="stat">Avg P2</span></div>
+                            <div class="roster-row"><span class="role-tag">Driver</span><span>Drift</span><span class="stat">Avg P5</span></div>
+                            <div class="roster-row"><span class="role-tag">Analyst</span><span>Grid</span><span class="stat">Strats</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GEAR -->
+        <section id="gear" class="section page-section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">BATTLE GEAR</span></h2>
+                <div class="skills-grid">
+                    <!-- MOBILE -->
+                    <div class="skill-card hover-tilt tech-hover scroll-reveal">
+                        <div class="icon">📱</div>
+                        <h3>Mobile</h3>
+                        <div class="gear-list">
+                            <div class="gear-item"><span>ROG Phone 8 Pro</span> <span class="pro-tag">Rex</span></div>
+                            <div class="gear-item"><span>iPhone 15 Pro Max</span> <span class="pro-tag">Nova</span></div>
+                        </div>
+                        <button class="btn btn-outline view-specs-btn">VIEW SPECS</button>
+                    </div>
+
+                    <!-- MONITOR -->
+                    <div class="skill-card hover-tilt tech-hover scroll-reveal" style="transition-delay: 100ms;">
+                        <div class="icon">🖥️</div>
+                        <h3>Monitor</h3>
+                        <div class="gear-list">
+                            <div class="gear-item"><span>Zowie XL2566K</span> <span class="pro-tag">Ace</span></div>
+                            <div class="gear-item"><span>Alienware AW2524H</span> <span class="pro-tag">Viper</span></div>
+                        </div>
+                        <button class="btn btn-outline view-specs-btn">VIEW SPECS</button>
+                    </div>
+
+                    <!-- KEYBOARD -->
+                    <div class="skill-card hover-tilt tech-hover scroll-reveal" style="transition-delay: 200ms;">
+                        <div class="icon">⌨️</div>
+                        <h3>Keyboard</h3>
+                        <div class="gear-list">
+                            <div class="gear-item"><span>Wooting 60HE</span> <span class="pro-tag">Ace</span></div>
+                            <div class="gear-item"><span>Razer Huntsman V3</span> <span class="pro-tag">Shadow</span></div>
+                        </div>
+                        <button class="btn btn-outline view-specs-btn">VIEW SPECS</button>
+                    </div>
+
+                    <!-- MOUSE -->
+                    <div class="skill-card hover-tilt tech-hover scroll-reveal" style="transition-delay: 300ms;">
+                        <div class="icon">🖱️</div>
+                        <h3>Mouse</h3>
+                        <div class="gear-list">
+                            <div class="gear-item"><span>Logitech G Pro X Superlight</span> <span class="pro-tag">Viper</span></div>
+                            <div class="gear-item"><span>Razer DeathAdder V3</span> <span class="pro-tag">Nova</span></div>
+                        </div>
+                        <button class="btn btn-outline view-specs-btn">VIEW SPECS</button>
+                    </div>
+
+                    <!-- HEADSET -->
+                    <div class="skill-card hover-tilt tech-hover scroll-reveal" style="transition-delay: 400ms;">
+                        <div class="icon">🎧</div>
+                        <h3>Headset</h3>
+                        <div class="gear-list">
+                            <div class="gear-item"><span>HyperX Cloud III</span> <span class="pro-tag">Shadow</span></div>
+                            <div class="gear-item"><span>Sennheiser IE 600</span> <span class="pro-tag">Rex</span></div>
+                        </div>
+                        <button class="btn btn-outline view-specs-btn">VIEW SPECS</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MATCHES -->
+        <section id="matches" class="section page-section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">RECENT MATCHES</span></h2>
+                <div class="project-grid">
+                    <div class="project-card scroll-reveal glow-card">
+                        <div class="project-thumb parallax" style="background-image: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80');">
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="tag">Grand Finals</span>
+                            <h3>VCS Championship</h3>
+                            <p>A flawless 3-0 sweep against the reigning champions featuring back-to-back MVP performances.</p>
+                            <a href="https://youtube.com/voidesports" target="_blank" rel="noopener noreferrer" class="view-link magnetic">Watch VOD &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="project-card scroll-reveal glow-card" style="transition-delay: 150ms;">
+                        <div class="project-thumb parallax" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80');">
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="tag">Bootcamp Scrims</span>
+                            <h3>T1 International</h3>
+                            <p>Intense offshore boot-camping sessions testing innovative double-sniper setups.</p>
+                            <a href="https://twitter.com/voidesports" target="_blank" rel="noopener noreferrer" class="view-link magnetic">View Highlights &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECENT MATCHES -->
+        <section id="matches" class="section page-section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">COMMAND</span> CENTER // MATCHES</h2>
+                <div class="matches-grid">
+                    <div class="match-card scroll-reveal">
+                        <div class="match-meta">
+                            <span class="match-tag status-win">FINAL (W)</span>
+                            <span class="match-date">MAR 22 // 21:00 CEST</span>
+                        </div>
+                        <div class="match-teams">
+                            <div class="team-self">VOID</div>
+                            <div class="vs">VS</div>
+                            <div class="team-opp">QUANTUM</div>
+                        </div>
+                        <div class="match-score">3 - 1</div>
+                        <div class="match-game">VALORANT // ELITE PRO LEAGUE</div>
+                    </div>
+
+                    <div class="match-card scroll-reveal" style="transition-delay: 100ms;">
+                        <div class="match-meta">
+                            <span class="match-tag status-live">LIVE NOW</span>
+                            <span class="match-date">MAR 24 // 19:30 IST</span>
+                        </div>
+                        <div class="match-teams">
+                            <div class="team-self">VOID</div>
+                            <div class="vs">VS</div>
+                            <div class="team-opp">OMEGA</div>
+                        </div>
+                        <div class="match-score">1 - 0</div>
+                        <div class="match-game">CS2 // BALTIC MAJOR</div>
+                    </div>
+
+                    <div class="match-card scroll-reveal" style="transition-delay: 200ms;">
+                        <div class="match-meta">
+                            <span class="match-tag status-upcoming">UPCOMING</span>
+                            <span class="match-date">MAR 26 // 18:00 EST</span>
+                        </div>
+                        <div class="match-teams">
+                            <div class="team-self">VOID</div>
+                            <div class="vs">VS</div>
+                            <div class="team-opp">TITAN</div>
+                        </div>
+                        <div class="match-score">VS</div>
+                        <div class="match-game">LEAGUE OF LEGENDS // WORLD SERIES</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section id="achievements" class="section page-section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">TROPHY CASE</span></h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card scroll-reveal">
+                        <div class="trophy-icon">🏆</div>
+                        <h3>Game 1 Championship 2026</h3>
+                        <p class="achievement-meta">1st Place // Game 1</p>
+                        <p class="achievement-desc">Dominated the grand finals with a clean 3-0 sweep, earning the title of undisputed champions.</p>
+                    </div>
+                    <div class="achievement-card scroll-reveal" style="transition-delay: 100ms;">
+                        <div class="trophy-icon">🥇</div>
+                        <h3>Game 2 Open 2025</h3>
+                        <p class="achievement-meta">1st Place // Game 2</p>
+                        <p class="achievement-desc">Secured victory across 6 consecutive matches without dropping a single map throughout the tournament.</p>
+                    </div>
+                    <div class="achievement-card scroll-reveal" style="transition-delay: 200ms;">
+                        <div class="trophy-icon">🥈</div>
+                        <h3>Game 3 Split 2 Playoffs</h3>
+                        <p class="achievement-meta">2nd Place // Game 3</p>
+                        <p class="achievement-desc">Finished as runners-up after an intense last-round showdown in the final circle.</p>
+                    </div>
+                    <div class="achievement-card scroll-reveal" style="transition-delay: 300ms;">
+                        <div class="trophy-icon">🏅</div>
+                        <h3>Game 4 World Qualifier 2025</h3>
+                        <p class="achievement-meta">Top 4 // Game 4</p>
+                        <p class="achievement-desc">Secured a spot at the World Championship stage after an electrifying regional qualification run.</p>
+                    </div>
+                    <div class="achievement-card scroll-reveal" style="transition-delay: 400ms;">
+                        <div class="trophy-icon">🎖️</div>
+                        <h3>Game 5 Grand Prix 2025</h3>
+                        <p class="achievement-meta">3rd Place // Game 5</p>
+                        <p class="achievement-desc">Podium finish in the inaugural season, setting records for fastest lap times.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SOCIALS -->
+        <section id="socials" class="section page-section">
+            <div class="container" style="text-align: center;">
+                <h2 class="section-title"><span class="accent">CONNECT</span> WITH US</h2>
+                <div class="socials-list">
+                    <!-- INSTAGRAM -->
+                    <div class="social-item instagram" data-platform="instagram">
+                        <div class="social-content">
+                            <div class="social-icon"><img src="instagram_logo.png" alt="Instagram Logo"></div>
+                            <span class="social-name">INSTAGRAM</span>
+                        </div>
+                        <div class="social-action">
+                            <a href="https://instagram.com/voidesports" target="_blank" rel="noopener noreferrer" class="social-follow-link">FOLLOW &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- X (TWITTER) -->
+                    <div class="social-item twitter" data-platform="twitter">
+                        <div class="social-content">
+                            <div class="social-icon"><img src="x_logo.png" alt="X Logo"></div>
+                            <span class="social-name">X (TWITTER)</span>
+                        </div>
+                        <div class="social-action">
+                            <a href="https://x.com/voidesports" target="_blank" rel="noopener noreferrer" class="social-follow-link">FOLLOW &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- THREADS -->
+                    <div class="social-item threads" data-platform="threads">
+                        <div class="social-content">
+                            <div class="social-icon"><img src="threads_logo.png" alt="Threads Logo"></div>
+                            <span class="social-name">THREADS</span>
+                        </div>
+                        <div class="social-action">
+                            <a href="https://threads.net/@voidesports" target="_blank" rel="noopener noreferrer" class="social-follow-link">FOLLOW &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- DISCORD -->
+                    <div class="social-item discord" data-platform="discord">
+                        <div class="social-content">
+                            <div class="social-icon"><img src="discord_logo.png" alt="Discord Logo"></div>
+                            <span class="social-name">DISCORD</span>
+                        </div>
+                        <div class="social-action">
+                            <a href="https://discord.gg/void" target="_blank" rel="noopener noreferrer" class="social-follow-link">JOIN SERVER &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Void Esports. Built for Victory.</p>
+        </div>
+    </footer>
+
+    <div id="tech-tooltip" class="tooltip"></div>
+
+    <!-- Page Transition Curtain -->
+    <div class="transition-curtain">
+        <div class="curtain-panel"></div>
+        <div class="curtain-panel"></div>
+        <div class="curtain-panel"></div>
+    </div>
+
+    <div class="watermark">Template by SickShubh</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
